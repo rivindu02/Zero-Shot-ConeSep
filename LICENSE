@@ -1,0 +1,9 @@
+Project licensing status
+========================
+No new license is assigned to the user's original contributions by this setup.
+All rights remain with their respective owners until the project owner selects
+a distribution license. This file is not a replacement for upstream licenses.
+
+The official ConeSep repository advertises Apache-2.0. Individual vendored LAVIS
+files retain Salesforce BSD-3-Clause headers. The full upstream license files
+must accompany any redistribution. See THIRD_PARTY_NOTICES.md.
