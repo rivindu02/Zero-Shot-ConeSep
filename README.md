@@ -18,7 +18,7 @@ Keep its Python3.10/CUDA dependencies separate from the Colab TPU setup.
 ## What exists
 
 - Paper reading and equation-to-source audit, protocol, implementation plan,
-  known issues, provenance records and persistent `AGENTS.md` rules.
+  known issues and provenance records.
 - Browser-retrieved upstream source snapshots, plus a pinned checkout utility.
 - Strict adapters for the three observed LAION-CIR schemas; image decode/path
   checks; SHA256/pixel/dHash fingerprints; connected-component source splitting;
@@ -50,8 +50,8 @@ checkpoint. Supervised reproduction is a separate experiment with separate
 checkpoints. Target-trained official ConeSep weights cannot initialize zero-shot
 runs. The previous TransAgg project is a data-reference source only.
 
-The paper is preserved at `paper.pdf`; full reading notes are in
-`PAPER_MEMORY.txt`. See [paper analysis](docs/PAPER_ANALYSIS.md) for the exact
+The paper is preserved at `paper.pdf`. See
+[paper analysis](docs/PAPER_ANALYSIS.md) for the exact
 equation-to-code map and mathematical discrepancies. No algorithm was silently
 fixed. The NumPy mathematical routines are diagnostics, not model losses.
 

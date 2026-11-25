@@ -1,8 +1,8 @@
 # Paper analysis
 
 Read on 2026-11-25: supplied `paper.pdf`, 24 pages (main paper, supplements,
-figures, references). The original PDF remains intact. `PAPER_MEMORY.txt` contains
-the detailed reading notes; this document adds the source-code comparison.
+figures, references). The original PDF remains intact. This document records the paper analysis
+and source-code comparison.
 
 ## Research question
 
@@ -108,6 +108,6 @@ or zero-shot generalization. No explicit separation theorem was located.
 
 ## Sources
 
-- Local `paper.pdf` and `PAPER_MEMORY.txt`.
+- Local `paper.pdf`.
 - [Official core source](https://github.com/iLearn-Lab/CVPR26-ConeSep/blob/main/lavis/models/blip2_models/ConeSep.py).
 - [Official trainer](https://github.com/iLearn-Lab/CVPR26-ConeSep/blob/main/train.py).

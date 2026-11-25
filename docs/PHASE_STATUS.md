@@ -5,7 +5,7 @@ verification. No expensive training or large dataset/weight download occurred.
 
 ## Phase 0 — substantial audit delivered; external verification gates remain
 
-Files: `AGENTS.md`, `README.md`, `THIRD_PARTY_NOTICES.md`, `LICENSE` (license
+Files: `README.md`, `THIRD_PARTY_NOTICES.md`, `LICENSE` (license
 status, not a newly assigned license), `.gitignore`, project/dependency metadata;
 `docs/PAPER_ANALYSIS.md`, `CODEBASE_ANALYSIS.md`, `IMPLEMENTATION_PLAN.md`,
 `EXPERIMENT_PROTOCOL.md`, `KNOWN_ISSUES.md`, `TPU_COLAB.md`, `upstream_lock.json`;

@@ -2,7 +2,7 @@
 
 ## Phase 0: source audit (substantial audit complete; checkout/config gates open)
 
-Deliverables: this plan, paper/code analysis, protocol, issues, AGENTS.md,
+Deliverables: this plan, paper/code analysis, protocol, issues,
 provenance lock and audit snapshots. Core model and root pipelines inspected.
 Remaining: full clone, full license and general initialization chain verification,
 dependency resolution in the actual Colab runtime, real archive inspection.
