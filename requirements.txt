@@ -1,0 +1,4 @@
+# CPU data/audit dependencies. Install the accelerator's torch separately.
+numpy>=1.24
+Pillow>=10.0
+PyYAML>=6.0
