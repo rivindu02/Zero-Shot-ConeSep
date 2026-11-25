@@ -1,0 +1,19 @@
+{
+  "status": "prepared_unverified_upstream_reference",
+  "protocol": "supervised_reference",
+  "dataset": "fashioniq",
+  "initialization": "general_BLIP2_pretrain_pending_full_loader_audit",
+  "epochs": 20,
+  "warmup_epochs": 2,
+  "batch_size": 128,
+  "learning_rate": 2e-05,
+  "workers": 4,
+  "seed": 42,
+  "injected_noise_ratio": 0.2,
+  "implementation": "unmodified_upstream",
+  "paper_vs_code_query_weight": {
+    "paper": 0.5,
+    "upstream_default": 0.8
+  },
+  "accelerator": "cuda_reference_only"
+}
