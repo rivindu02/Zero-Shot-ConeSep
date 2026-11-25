@@ -1,0 +1,28 @@
+ZERO-SHOT TRANSFER WITH CONESEP
+Theme: Navy, ivory and muted brass.
+
+10-minute presentation: 13 main slides including Thank you, 600 seconds of planned delivery.
+
+PRESENT
+  ConeSep_10min.pdf — 13 main slides including Thank you, embedded fonts.
+  ConeSep_10min.pptx — PowerPoint with speaker notes; four appendix slides are hidden from the normal slideshow.
+  index.html — offline browser deck; keep the assets folder beside it.
+
+REHEARSE
+  SPEAKER_NOTES.md — full script with per-slide start/end times.
+  Main talk ends after slide 13. Appendix slides are for questions.
+  In the browser: arrows/space to navigate; F for full screen; N for notes.
+
+REFERENCE
+  ConeSep_10min_with_appendix.pdf — all 17 slides.
+  SLIDES.md — compact Markdown outline.
+  ASSET_SOURCES.json — paper figures and chart attribution.
+  build_manifest.json — sources, hashes, timing and numeric/layout checks.
+
+RESULTS
+  Zero-shot baseline AVG 40.68%; zero-shot ConeSep AVG 31.50%.
+  ConeSep trails by 9.18 percentage points in this small, single-seed pilot.
+  Local supervised references use different budgets and objectives.
+
+Typography: Noto Serif headings and Noto Sans body text. The PDFs embed the fonts.
+No dataset images beyond the attributed paper figure extracts; no model weights.
