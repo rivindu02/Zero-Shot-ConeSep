@@ -1,0 +1,9 @@
+# Historical upstream README environment, NOT a Colab TPU installation recipe.
+# Python 3.8.10; torch 2.1.0 CUDA cu121; torchvision 0.16.0.
+# Run only in an isolated compatible reference environment, after pip dry-run.
+scikit-learn==1.3.2
+transformers==4.25.0
+salesforce-lavis==1.0.2
+timm==0.9.16
+# Upstream entrypoint also imports clip, thop and setproctitle.
+# Package resolution and all transitive dependencies remain unverified.
