@@ -48,7 +48,7 @@ from google.colab import drive
 drive.mount("/content/drive")
 PERSIST = Path("/content/drive/MyDrive/ZeroShotConeSep")
 PROJECT = PERSIST / "project"
-assert (PROJECT / "AGENTS.md").is_file(), "Mount Drive and check the uploaded project directory"
+assert (PROJECT / "pyproject.toml").is_file(), "Mount Drive and check the uploaded project directory"
 os.chdir(PROJECT)
 os.environ["PYTHONPATH"] = str(PROJECT / "src")
 os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
