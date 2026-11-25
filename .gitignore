@@ -27,6 +27,13 @@ wandb/
 /server_reference/
 /SERVER_COPY_MANIFEST.json
 /SERVER_COPY_SUMMARY.json
+/cache/
+# Track dataset references, while keeping downloaded data out of Git.
+/datasets/**
+!/datasets/**/
+!/datasets/**/*.url
+!/datasets/**/*.location.json
+!/datasets/**/README.md
 
 # Local agent instructions, notes, and publishing helper.
 /AGENTS.md

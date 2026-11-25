@@ -1,0 +1,9 @@
+{
+  "filename": "laion_cir_combined.tar.gz",
+  "kind": "LAION dataset archive, not model weights",
+  "drive_url": "https://drive.google.com/file/d/1McMGfPoJFjFttlMwFXPUl2eNBjQDmyzZ/view",
+  "drive_file_id": "1McMGfPoJFjFttlMwFXPUl2eNBjQDmyzZ",
+  "size_bytes": 3410151997,
+  "sha256": "4573fe14cd134163e417205333dd39d98ba0f7756b0c2c08304e9984542354f3",
+  "verification": "Drive page returned HTTP 200 with title laion_cir_combined.tar.gz - Google Drive; metadata matches prior server transfer. No archive downloaded."
+}
