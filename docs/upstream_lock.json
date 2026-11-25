@@ -1,0 +1,13 @@
+{
+  "audit_date": "2026-11-25",
+  "ConeSep": {
+    "url": "https://github.com/iLearn-Lab/CVPR26-ConeSep.git",
+    "commit": "bd4bf629ebe68045c1a54dcc61e4a3ea65f8759b",
+    "status": "commit observed via GitHub history; full local checkout unavailable",
+    "snapshot_branch": "main",
+    "snapshot_byte_identity_to_pin_verified": false
+  },
+  "ZS-CIR": {"url": "https://github.com/Code-kunkun/ZS-CIR.git", "commit": null},
+  "LAVIS": {"url": "https://github.com/salesforce/LAVIS.git", "commit": null},
+  "previous_project": {"url": "https://github.com/rivindu02/Zero-shot-CIR-EN3160-project", "commit": null}
+}
