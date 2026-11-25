@@ -1,0 +1,27 @@
+{
+  "status": "E3_E4_FASHIONIQ_VAL_COMPARISON_IMPLEMENTED_RESULTS_PENDING",
+  "experiments": {
+    "E1": "supervised FashionIQ upstream reference",
+    "E2": "supervised CIRR upstream reference",
+    "E3": "implemented matched BLIP-2 CIR: symmetric diagonal InfoNCE over max-query-token similarities",
+    "E4": "full ConeSep external-source training"
+  },
+  "noise_ratios": [
+    0.0,
+    0.2,
+    0.5,
+    0.8
+  ],
+  "initial_priority": [
+    0.0,
+    0.2
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "architectural_changes_allowed": false,
+  "correction_modes": "upstream faithful and separately named reviewed mathematical variants only",
+  "implemented_scope": "FashionIQ/val only; shared LAION-only image-screened comparison"
+}
