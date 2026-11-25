@@ -27,3 +27,13 @@ wandb/
 /server_reference/
 /SERVER_COPY_MANIFEST.json
 /SERVER_COPY_SUMMARY.json
+
+# Local agent instructions, notes, and publishing helper.
+/AGENTS.md
+/PAPER_MEMORY.txt
+/.agents/
+/.codex/
+/.aws/
+/.git-local/
+/publish_repo.py
+/cleanup_agent_notes.sh
