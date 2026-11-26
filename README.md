@@ -15,6 +15,16 @@ The **entc CUDA server environment and a source-only CUDA FP32 path are availabl
 [server connection and activation instructions](docs/SERVER_ENTC.md).
 Keep its Python3.10/CUDA dependencies separate from the Colab TPU setup.
 
+## Presentation
+
+[![Open in Canva](https://img.shields.io/badge/Open%20in-Canva-00C4CC?logo=canva&logoColor=white)](https://canva.link/ltmhif2z2qepvh8)
+
+The final ConeSep presentation is hosted on Canva:
+**[open the presentation in Canva](https://canva.link/ltmhif2z2qepvh8)**.
+Open it in Canva to play the embedded videos. A static PDF export is kept at
+[presentations/Conesep_presentation.pdf](presentations/Conesep_presentation.pdf),
+but its videos do not play.
+
 ## What exists
 
 - Paper reading and equation-to-source audit, protocol, implementation plan,
